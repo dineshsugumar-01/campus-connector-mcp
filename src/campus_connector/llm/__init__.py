@@ -1,0 +1,1 @@
+"""Optional LLM orchestration adapter."""
